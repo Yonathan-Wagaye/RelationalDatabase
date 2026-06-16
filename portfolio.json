@@ -1,0 +1,29 @@
+{
+  "title": "Relational Database System",
+  "description": "A Python file-based relational database with CSV storage, relational algebra operations, and an interactive CLI for querying products, customers, and orders.",
+  "detailDescription": "This project implements a lightweight relational database engine in Python without external database libraries. Data is stored in CSV files and loaded into column-oriented tables. The system supports core relational operations—selection, projection, join, and group-by—along with row-level insert and delete. An interactive menu drives fourteen business queries, from listing customer records by town to finding the most valuable order, customers who ordered a product in a given month, and customers with no orders in a year. Built as a databases coursework project, it demonstrates how relational concepts map to real query logic over structured files.",
+  "category": ["Databases"],
+  "techStack": ["Python", "CSV", "Relational Algebra", "CLI"],
+  "features": [
+    {
+      "title": "CSV-Backed Tables",
+      "description": "Load and persist four related tables—products, customers, orders, and order details—from CSV files with automatic type parsing for numeric fields."
+    },
+    {
+      "title": "Relational Algebra Operations",
+      "description": "Perform selection, projection, join, and group-by over in-memory tables using a custom Table and DataBaseFile abstraction."
+    },
+    {
+      "title": "Interactive Query Menu",
+      "description": "Run fifteen menu-driven operations including file browsing, customer lookups, monthly order reports, and aggregate analytics from the terminal."
+    },
+    {
+      "title": "Row-Level Data Management",
+      "description": "Insert and delete individual rows in any table with changes written back to the corresponding CSV file."
+    },
+    {
+      "title": "Business Analytics Queries",
+      "description": "Answer questions such as best order value for a product, last-k orders placed, product customer counts by month, and customers with repeated same-day orders."
+    }
+  ]
+}

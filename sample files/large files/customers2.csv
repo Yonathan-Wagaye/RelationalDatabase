@@ -1,0 +1,31 @@
+CustomerNumber,CustomerName,Street,Number,Town,PostalCode,CreditLimit,CurrentBalance
+10001,Alice Smith,Main St,655,Brooklyn,10000,1557.65,1483.1
+10002,Bob Johnson,Oak Ave,251,Manhattan,10001,2620.5,1472.94
+10003,Carol Williams,Maple Dr,693,Queens,10002,7536.34,1090.73
+10004,David Brown,Cedar Ln,605,Bronx,10003,4508.26,59.59
+10005,Eva Jones,Pine Rd,224,Staten Island,10004,2710.28,1204.04
+10006,Frank Garcia,Elm St,575,Hoboken,10005,2388.96,1299.77
+10007,Grace Miller,Washington Blvd,559,Newark,10006,4485.44,898.42
+10008,Henry Davis,Main St,285,Brooklyn,10007,8189.59,13.0
+10009,Ivy Wilson,Oak Ave,826,Manhattan,10008,2016.76,845.23
+10010,Jack Moore,Maple Dr,285,Queens,10009,1977.06,1914.43
+10011,Karen Taylor,Cedar Ln,345,Bronx,10010,1471.0,759.85
+10012,Leo Anderson,Pine Rd,368,Staten Island,10011,8551.2,1207.45
+10013,Mia Thomas,Elm St,827,Hoboken,10012,912.78,918.85
+10014,Noah Jackson,Washington Blvd,128,Newark,10013,9744.6,757.07
+10015,Olivia White,Main St,566,Brooklyn,10014,3285.19,1257.28
+10016,Paul Harris,Oak Ave,907,Manhattan,10015,8686.22,1154.7
+10017,Quinn Martin,Maple Dr,722,Queens,10016,1160.77,1322.53
+10018,Rita Thompson,Cedar Ln,792,Bronx,10017,3249.19,159.58
+10019,Sam Young,Pine Rd,239,Staten Island,10018,8731.59,760.25
+10020,Tina King,Elm St,465,Hoboken,10019,6539.0,729.66
+10021,Uma Wright,Washington Blvd,380,Newark,10020,3875.07,1340.35
+10022,Victor Lopez,Main St,719,Brooklyn,10021,9398.22,1296.07
+10023,Wendy Hill,Oak Ave,624,Manhattan,10022,6532.29,1068.28
+10024,Xander Scott,Maple Dr,251,Queens,10023,2052.32,758.91
+10025,Yara Green,Cedar Ln,948,Bronx,10024,6580.0,1113.9
+10026,Zoe Adams,Pine Rd,702,Staten Island,10025,3580.69,1536.63
+10027,James Baker,Elm St,58,Hoboken,10026,2675.96,64.2
+10028,Linda Nelson,Washington Blvd,324,Newark,10027,4311.07,132.38
+10029,Mark Carter,Main St,936,Brooklyn,10028,9457.64,1752.74
+10030,Nina Mitchell,Oak Ave,323,Manhattan,10029,2519.95,998.46
